@@ -5,10 +5,10 @@ function App() {
   const [length, setLength] = useState(8); 
   const [numberAllowed, setNumberAllowed] = useState(false);
   const [charAllowed, setCharAllowed] = useState(false)
-  // const [password, setPassword] = useState("")
+  const [password, setPassword] = useState("")
 
   // useRef hook 
-// const passwordRef = useRef(null)
+const passwordRef = useRef(null)
 
   const passwordGenerator = useCallback(() => {
     // let pass = ""
