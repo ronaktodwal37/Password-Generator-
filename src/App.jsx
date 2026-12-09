@@ -22,14 +22,14 @@ const passwordRef = useRef(null)
       pass += str.charAt(char)
     }
 
-    // setPassword(pass)
+    setPassword(pass)
 
   } , [length,numberAllowed,charAllowed,setPassword])
 
   const copyPasswordToClipboard = useCallback(()=> {
-    // passwordRef.current?.select();
-    // passwordRef.current?.setSelectionRange(0,100);
-    // window.navigator.clipboard.writeText(password)
+    passwordRef.current?.select();
+    passwordRef.current?.setSelectionRange(0,100);
+    window.navigator.clipboard.writeText(password)
   },[password])
 
 useEffect(()=> {
